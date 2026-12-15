@@ -1,0 +1,128 @@
+{
+ "config": {
+  "rigid_water": 1,
+  "hydrogen_mass": 1.008
+ },
+ "rows": [
+  {
+   "timestep_fs": 1.0,
+   "drifts": [
+    -3.367272369836406e-05,
+    1.969551626950182e-05,
+    -0.00019949852088982283
+   ],
+   "mean": -7.115857610622835e-05,
+   "std": 0.00011430397337629601,
+   "all_pass": true,
+   "all_fail": false
+  },
+  {
+   "timestep_fs": 2.0,
+   "drifts": [
+    0.0003833243824465067,
+    0.0007059910003543805,
+    1.0059890003408834e-05
+   ],
+   "mean": 0.00036645842426809863,
+   "std": 0.00034827198135586635,
+   "all_pass": true,
+   "all_fail": false
+  },
+  {
+   "timestep_fs": 3.0,
+   "drifts": [
+    0.0014919873436616195,
+    -0.0012024187694946549,
+    -8.711885082478506e-05
+   ],
+   "mean": 6.748324111405987e-05,
+   "std": 0.0013538398837297473,
+   "all_pass": true,
+   "all_fail": false
+  },
+  {
+   "timestep_fs": 4.0,
+   "drifts": [
+    -0.0006745056246727706,
+    -0.0004278362004137037,
+    0.00041447690252538824
+   ],
+   "mean": -0.00022928830752036206,
+   "std": 0.0005709962219358475,
+   "all_pass": true,
+   "all_fail": false
+  },
+  {
+   "timestep_fs": 5.0,
+   "drifts": [
+    -0.0015658196512200312,
+    -0.0019816063587195006,
+    -0.00635199887184064
+   ],
+   "mean": -0.003299808293926724,
+   "std": 0.002651437372344136,
+   "all_pass": true,
+   "all_fail": false
+  },
+  {
+   "timestep_fs": 6.0,
+   "drifts": [
+    -0.027379820631395883,
+    0.042215664210944415,
+    -0.010628294192498913
+   ],
+   "mean": 0.0014025164623498731,
+   "std": 0.03632407165186361,
+   "all_pass": true,
+   "all_fail": false
+  },
+  {
+   "timestep_fs": 7.0,
+   "drifts": [
+    0.44431970087475764,
+    0.12155253272364612,
+    0.359814987121513
+   ],
+   "mean": 0.3085624069066389,
+   "std": 0.16737616748833614,
+   "all_pass": false,
+   "all_fail": true
+  },
+  {
+   "timestep_fs": 8.0,
+   "drifts": [
+    3.951110809163743,
+    4.488503227114221,
+    null
+   ],
+   "mean": null,
+   "std": null,
+   "all_pass": false,
+   "all_fail": true
+  },
+  {
+   "timestep_fs": 9.0,
+   "drifts": [
+    null,
+    null,
+    null
+   ],
+   "mean": null,
+   "std": null,
+   "all_pass": false,
+   "all_fail": true
+  }
+ ],
+ "verdict": {
+  "drift_limit": 0.1,
+  "nve_ps": 50.0,
+  "seeds": 3,
+  "expected_largest_stable_fs": [
+   2.0,
+   4.0
+  ],
+  "conserved_to_at_least_fs": 6.0,
+  "fails_by_fs": 7.0,
+  "hypothesis_holds": false
+ }
+}

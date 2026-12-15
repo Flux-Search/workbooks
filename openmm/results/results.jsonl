@@ -1,0 +1,13 @@
+{"round": 0, "config": {"timestep_fs": 1.0, "rigid_water": 1, "hydrogen_mass": 1.008}, "score": 1.0, "kept": true}
+{"round": 1, "knob": "timestep_fs", "config": {"timestep_fs": 2.0, "rigid_water": 1, "hydrogen_mass": 1.008}, "score": 2.0, "kept": true, "best": 2.0, "seconds": 61.3}
+{"round": 2, "knob": "rigid_water", "config": {"timestep_fs": 2.0, "rigid_water": 0, "hydrogen_mass": 1.008}, "score": 2.0, "kept": false, "best": 2.0, "seconds": 53.0}
+{"round": 3, "knob": "hydrogen_mass", "config": {"timestep_fs": 2.0, "rigid_water": 1, "hydrogen_mass": 2.008}, "score": 2.0, "kept": false, "best": 2.0, "seconds": 56.9}
+{"round": 4, "knob": "timestep_fs", "config": {"timestep_fs": 3.0, "rigid_water": 1, "hydrogen_mass": 1.008}, "score": 3.0, "kept": true, "best": 3.0, "seconds": 44.0}
+{"round": 5, "knob": "rigid_water", "config": {"timestep_fs": 3.0, "rigid_water": 0, "hydrogen_mass": 1.008}, "score": 0.0, "kept": false, "best": 3.0, "seconds": 8.0}
+{"round": 6, "knob": "hydrogen_mass", "config": {"timestep_fs": 3.0, "rigid_water": 1, "hydrogen_mass": 2.008}, "score": 3.0, "kept": false, "best": 3.0, "seconds": 44.0}
+{"round": 7, "knob": "timestep_fs", "config": {"timestep_fs": 4.0, "rigid_water": 1, "hydrogen_mass": 1.008}, "score": 4.0, "kept": true, "best": 4.0, "seconds": 37.1}
+{"round": 8, "knob": "rigid_water", "config": {"timestep_fs": 4.0, "rigid_water": 0.5, "hydrogen_mass": 1.008}, "score": 4.0, "kept": false, "best": 4.0, "seconds": 36.0}
+{"round": 9, "knob": "hydrogen_mass", "config": {"timestep_fs": 4.0, "rigid_water": 1, "hydrogen_mass": 1.508}, "score": 4.0, "kept": false, "best": 4.0, "seconds": 34.0}
+{"round": 10, "knob": "timestep_fs", "config": {"timestep_fs": 5.0, "rigid_water": 1, "hydrogen_mass": 1.008}, "score": 5.0, "kept": true, "best": 5.0, "seconds": 31.3}
+{"round": 11, "knob": "rigid_water", "config": {"timestep_fs": 5.0, "rigid_water": 0.5, "hydrogen_mass": 1.008}, "score": 5.0, "kept": false, "best": 5.0, "seconds": 37.0}
+{"round": 12, "knob": "hydrogen_mass", "config": {"timestep_fs": 5.0, "rigid_water": 1, "hydrogen_mass": 1.508}, "score": 5.0, "kept": false, "best": 5.0, "seconds": 38.8}

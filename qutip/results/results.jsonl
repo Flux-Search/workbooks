@@ -1,0 +1,19 @@
+{"round": 0, "config": {"duration_ns": 20.0, "amp_scale": 1.0, "drag_beta": 0.0}, "score": 0.992717, "kept": true}
+{"round": 1, "knob": "duration_ns", "config": {"duration_ns": 24.0, "amp_scale": 1.0, "drag_beta": 0.0}, "score": 0.99469, "kept": true, "best": 0.99469, "seconds": 0.8}
+{"round": 2, "knob": "drag_beta", "config": {"duration_ns": 24.0, "amp_scale": 1.0, "drag_beta": 0.4}, "score": 0.99937, "kept": true, "best": 0.99937, "seconds": 0.8}
+{"round": 3, "knob": "amp_scale", "config": {"duration_ns": 24.0, "amp_scale": 1.02, "drag_beta": 0.4}, "score": 0.998912, "kept": false, "best": 0.99937, "seconds": 0.8}
+{"round": 4, "knob": "duration_ns", "config": {"duration_ns": 28.0, "amp_scale": 1.0, "drag_beta": 0.4}, "score": 0.999282, "kept": false, "best": 0.99937, "seconds": 0.8}
+{"round": 5, "knob": "drag_beta", "config": {"duration_ns": 24.0, "amp_scale": 1.0, "drag_beta": 0.8}, "score": 0.994486, "kept": false, "best": 0.99937, "seconds": 0.8}
+{"round": 6, "knob": "amp_scale", "config": {"duration_ns": 24.0, "amp_scale": 0.98, "drag_beta": 0.4}, "score": 0.998536, "kept": false, "best": 0.99937, "seconds": 0.8}
+{"round": 7, "knob": "duration_ns", "config": {"duration_ns": 20.0, "amp_scale": 1.0, "drag_beta": 0.4}, "score": 0.999444, "kept": true, "best": 0.999444, "seconds": 0.8}
+{"round": 8, "knob": "drag_beta", "config": {"duration_ns": 20.0, "amp_scale": 1.0, "drag_beta": 0.0}, "score": 0.992717, "kept": false, "best": 0.999444, "seconds": 0.8}
+{"round": 9, "knob": "amp_scale", "config": {"duration_ns": 20.0, "amp_scale": 1.01, "drag_beta": 0.4}, "score": 0.999418, "kept": false, "best": 0.999444, "seconds": 0.9}
+{"round": 10, "knob": "duration_ns", "config": {"duration_ns": 16.0, "amp_scale": 1.0, "drag_beta": 0.4}, "score": 0.99948, "kept": true, "best": 0.99948, "seconds": 0.8}
+{"round": 11, "knob": "drag_beta", "config": {"duration_ns": 16.0, "amp_scale": 1.0, "drag_beta": 0.6}, "score": 0.996536, "kept": false, "best": 0.99948, "seconds": 0.9}
+{"round": 12, "knob": "amp_scale", "config": {"duration_ns": 16.0, "amp_scale": 0.99, "drag_beta": 0.4}, "score": 0.999114, "kept": false, "best": 0.99948, "seconds": 0.9}
+{"round": 13, "knob": "duration_ns", "config": {"duration_ns": 12.0, "amp_scale": 1.0, "drag_beta": 0.4}, "score": 0.999345, "kept": false, "best": 0.99948, "seconds": 0.8}
+{"round": 14, "knob": "drag_beta", "config": {"duration_ns": 16.0, "amp_scale": 1.0, "drag_beta": 0.2}, "score": 0.996979, "kept": false, "best": 0.99948, "seconds": 0.9}
+{"round": 15, "knob": "amp_scale", "config": {"duration_ns": 16.0, "amp_scale": 1.005, "drag_beta": 0.4}, "score": 0.999545, "kept": true, "best": 0.999545, "seconds": 0.8}
+{"round": 16, "knob": "duration_ns", "config": {"duration_ns": 20.0, "amp_scale": 1.005, "drag_beta": 0.4}, "score": 0.999471, "kept": false, "best": 0.999545, "seconds": 0.8}
+{"round": 17, "knob": "drag_beta", "config": {"duration_ns": 16.0, "amp_scale": 1.005, "drag_beta": 0.5}, "score": 0.998737, "kept": false, "best": 0.999545, "seconds": 0.8}
+{"round": 18, "knob": "amp_scale", "config": {"duration_ns": 16.0, "amp_scale": 1.01, "drag_beta": 0.4}, "score": 0.99953, "kept": false, "best": 0.999545, "seconds": 0.8}

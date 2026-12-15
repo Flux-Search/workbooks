@@ -1,0 +1,91 @@
+{
+ "config": {
+  "duration_ns": 16.0,
+  "amp_scale": 1.005,
+  "drag_beta": 0.4
+ },
+ "rows": [
+  {
+   "duration_ns": 4,
+   "gaussian": 0.5866790661287635,
+   "drag": 0.920418898759861
+  },
+  {
+   "duration_ns": 6,
+   "gaussian": 0.815802176172741,
+   "drag": 0.9670862360998537
+  },
+  {
+   "duration_ns": 8,
+   "gaussian": 0.9348597459563132,
+   "drag": 0.9926053828778202
+  },
+  {
+   "duration_ns": 10,
+   "gaussian": 0.9721788642324937,
+   "drag": 0.9990179067357116
+  },
+  {
+   "duration_ns": 12,
+   "gaussian": 0.9811770339762523,
+   "drag": 0.999484234816208
+  },
+  {
+   "duration_ns": 16,
+   "gaussian": 0.9889764815846487,
+   "drag": 0.9995449139468274
+  },
+  {
+   "duration_ns": 20,
+   "gaussian": 0.9926680015890798,
+   "drag": 0.99947095556941
+  },
+  {
+   "duration_ns": 30,
+   "gaussian": 0.9961919244991865,
+   "drag": 0.999224863709215
+  },
+  {
+   "duration_ns": 40,
+   "gaussian": 0.9972626841538506,
+   "drag": 0.9989698733711672
+  },
+  {
+   "duration_ns": 60,
+   "gaussian": 0.9977068078661349,
+   "drag": 0.9984653608163169
+  },
+  {
+   "duration_ns": 80,
+   "gaussian": 0.9975386330259374,
+   "drag": 0.9979653695897137
+  },
+  {
+   "duration_ns": 120,
+   "gaussian": 0.9967796041222736,
+   "drag": 0.9969684449121122
+  },
+  {
+   "duration_ns": 160,
+   "gaussian": 0.995868919484462,
+   "drag": 0.9959752800142326
+  },
+  {
+   "duration_ns": 240,
+   "gaussian": 0.9939479602598579,
+   "drag": 0.993994950071361
+  }
+ ],
+ "verdict": {
+  "gaussian_best_ns": 60,
+  "gaussian_best_F": 0.9977068078661349,
+  "drag_best_ns": 16,
+  "drag_best_F": 0.9995449139468274,
+  "beta_found_ns": 0.4,
+  "beta_theory_ns": 0.3979,
+  "gaussian_has_interior_optimum": true,
+  "drag_optimum_shorter": true,
+  "drag_peak_higher": true,
+  "beta_within_25pct_of_theory": true
+ }
+}

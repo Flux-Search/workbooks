@@ -1,0 +1,15 @@
+.infisical.yaml
+.env*
+__pycache__/
+.ruff_cache/
+.venv/
+*.pyc
+# per-run scratch; the curated results are committed under results/
+out/
+# local test outputs inside a harness; a sandbox run copies them to <workbook>/results/
+*/harness/results.jsonl
+*/harness/sources.md
+*/harness/sweep.json
+*/harness/sweep.png
+*/harness/progress.png
+*/harness/results/
