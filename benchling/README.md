@@ -78,7 +78,7 @@ uv run run.py              # 10 rounds, then delete the sandbox
 
 Without Benchling credentials this is a dry run: `results/benchling.json` holds the request and nothing is sent.
 
-To create the entry in Benchling, register a [Benchling App](https://docs.benchling.com/docs/getting-started-benchling-apps), give it append access to a folder and set:
+To create the entry in Benchling, register a [Benchling App](https://docs.benchling.com/docs/getting-started-benchling-apps), give it append access to a folder and set the four variables below. Benchling Apps are available on Enterprise tenants.
 
 ```bash
 export BENCHLING_TENANT=your-tenant          # https://your-tenant.benchling.com
