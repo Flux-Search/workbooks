@@ -7,6 +7,7 @@ Every workbook has an editable file, a script to score it, and a loop that edits
 | Workbook | Question | Verdict | Run on boat.dev |
 | --- | --- | --- | --- |
 | [boat-autoresearch](boat-autoresearch/) | Can the loop answer five factual questions with cited passages? | Yes: 5 of 5 in 8 rounds (5 kept, 3 rejected) | 99 s, $0.0005 |
+| [benchling](benchling/) | Can the loop draft a Benchling notebook entry in which five PCR parameters each cite a passage? | Yes: 5 of 5 in 8 rounds (5 kept, 3 rejected). The Benchling write was a dry run | 83 s, $0.0004 |
 | [openmm](openmm/) | What is the largest timestep that conserves energy for rigid water? | Hypothesis of 2 to 4 fs falsified: conserved to at least 6 fs, fails by 7 fs | 25 min, $0.015 |
 | [qutip](qutip/) | Does DRAG shorten the best pi pulse on a transmon? | Hypothesis held: 60 ns to 16 ns, error down about 5 times, coefficient within 1% of theory | 101 s, $0.0005 |
 

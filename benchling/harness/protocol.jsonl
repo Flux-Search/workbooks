@@ -1,0 +1,5 @@
+{"id": "p1", "step": "Initial denaturation", "question": "What initial denaturation temperature and time does NEB recommend for PCR with Q5 High-Fidelity DNA Polymerase?", "answer_any": ["98°C", "98 °C", "98˚C"]}
+{"id": "p2", "step": "Extension time", "question": "How many seconds per kb of extension time does NEB recommend for Q5 High-Fidelity DNA Polymerase?", "answer_any": ["20–30 seconds", "20-30 seconds", "20–30 sec", "20-30 sec"]}
+{"id": "p3", "step": "Primer concentration", "question": "What final primer concentration does NEB recommend in a Q5 High-Fidelity PCR reaction?", "answer_any": ["0.5 µM", "0.5 μM", "0.5 uM"]}
+{"id": "p4", "step": "dNTP concentration", "question": "What final dNTP concentration does NEB recommend in a Q5 High-Fidelity PCR reaction?", "answer_any": ["200 µM", "200 μM", "200 uM"]}
+{"id": "p5", "step": "Annealing temperature", "question": "How should the annealing temperature be chosen for Q5 High-Fidelity DNA Polymerase relative to primer Tm?", "answer_any": ["Tm+3", "Tm + 3", "Tm+3°C", "3°C above", "3 °C above"]}

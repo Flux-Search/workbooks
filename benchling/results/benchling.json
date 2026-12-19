@@ -1,0 +1,211 @@
+{
+ "method": "POST",
+ "url": "https://<tenant>.benchling.com/api/v3/entry",
+ "problems": [],
+ "mode": "dry-run",
+ "not_sent_because": [
+  "BENCHLING_TENANT",
+  "BENCHLING_CLIENT_ID",
+  "BENCHLING_CLIENT_SECRET",
+  "BENCHLING_FOLDER_ID"
+ ],
+ "body": {
+  "name": "Q5 High-Fidelity PCR: protocol parameters with cited sources",
+  "folderId": "lib_REPLACE_ME",
+  "parts": [
+   {
+    "contentType": "section",
+    "title": "Protocol parameters"
+   },
+   {
+    "contentType": "text",
+    "text": "Each parameter below quotes the passage that supports it. The Sources table lists the page, the character span of each passage and the Flux request ID."
+   },
+   {
+    "contentType": "list_item",
+    "listType": "BULLET",
+    "text": "p1 Initial denaturation: We recommend assembling all reaction components on ice and quickly transferring the reactions to a thermocycler preheated … to the denaturation temperature (98°C). All components should be mixed prior to use. … Thermocycling Conditions for a Routine PCR: STEP TEMP TIME Initial Denaturation 98°C 30 seconds 25–35 Cycles 98°C 5–10 seconds 50–72°C* 10–30 seconds 72°C 20–30 seconds/kb Final Extension 72°C 2 minutes Hold 4°C ∞"
+   },
+   {
+    "contentType": "list_item",
+    "listType": "BULLET",
+    "text": "p2 Extension time: Thermocycling Conditions for a Routine PCR: STEP TEMP TIME Initial Denaturation 98°C 30 seconds 25-35 Cycles 98°C 5–10 seconds 50-72°C* 10–30 seconds 72°C 20–30 seconds/kb Final Extension 72°C 2 minutes Hold 4-10°C ∞ … * Use of the NEB Tm Calculator is highly recommended (www.neb.com/tmcalculator). … The recommended extension temperature is 72°C. Extension times are generally 20–30 seconds per kb for complex, genomic samples, but can be reduced to 10 seconds per kb for simple templates (plasmid, E. coli, etc.) or complex templates < 1 kb."
+   },
+   {
+    "contentType": "list_item",
+    "listType": "BULLET",
+    "text": "p3 Primer concentration: The best results are typically seen when using each primer at a final concentration of 0.5 μM in the reaction. … A final extension of 2 minutes at 72°C is recommended."
+   },
+   {
+    "contentType": "list_item",
+    "listType": "BULLET",
+    "text": "p4 dNTP concentration: The best results are typically seen when using each primer at a final concentration of 0.5 μM in the reaction. … The final concentration of dNTPs is 200 μM of each deoxynucleotide in the 1X Q5 High-Fidelity Master Mix. … The concentration of Q5 High-Fidelity DNA Polymerase in the Q5 High-Fidelity 2X Master Mix has been optimized for best"
+   },
+   {
+    "contentType": "list_item",
+    "listType": "BULLET",
+    "text": "p5 Annealing temperature: An initial denaturation of 30 seconds at 98°C is suf ficient for most amplicons from pure DNA templates. … The NEB Tm Calculator should be used to determine the annealing temperature when this enzyme. … 10–30 second annealing step at 3°C above the Tm of the lower Tm primer."
+   },
+   {
+    "contentType": "unstructured_table",
+    "name": "Sources",
+    "columnDefinitions": [
+     {
+      "name": "Parameter"
+     },
+     {
+      "name": "Source URL"
+     },
+     {
+      "name": "Characters"
+     },
+     {
+      "name": "Flux request"
+     }
+    ],
+    "rows": [
+     {
+      "cells": [
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "p1"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "https://www.neb.com/en/protocols/protocol-for-a-routine-pcr-e0555?pdf=true"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "255-378, 378-462, 912-1135"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "req_180eade935ab49ceb0804bae"
+        }
+       }
+      ]
+     },
+     {
+      "cells": [
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "p2"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "https://www.neb.com/-/media/nebus/files/manuals/manuale0555"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "4143-4369, 4369-4449, 6907-7149"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "req_464076ee513d4860b4254847"
+        }
+       }
+      ]
+     },
+     {
+      "cells": [
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "p3"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "https://www.neb.com/en/protocols/pcr-optimization-e0555?pdf=true"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "772-883, 2772-2827"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "req_c811028b90bd48efa43398ec"
+        }
+       }
+      ]
+     },
+     {
+      "cells": [
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "p4"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "https://www.neb.com/en/protocols/pcr-optimization-e0555?pdf=true"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "772-883, 1077-1182, 1366-1486"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "req_9a2f97cc9e1f48dfb24e794d"
+        }
+       }
+      ]
+     },
+     {
+      "cells": [
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "p5"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "https://www.neb.com/en/protocols/pcr-optimization-e0555?pdf=true"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "1546-1650, 2026-2120, 2139-2210"
+        }
+       },
+       {
+        "inputValue": {
+         "type": "text_value",
+         "value": "req_498ff82e0b7b44149eadcfd0"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
