@@ -1,0 +1,8 @@
+{
+ "name": "Q5 High-Fidelity PCR: protocol parameters with cited sources",
+ "folderId": "lib_REPLACE_ME",
+ "parts": [
+  {"contentType": "section", "title": "Protocol parameters"},
+  {"contentType": "text", "text": "Each parameter below quotes the passage that supports it. The Sources table lists the page, the character span of each passage and the Flux request ID."}
+ ]
+}

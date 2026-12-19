@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-19",
+ "rounds": 10,
+ "exit_code": 0,
+ "sandbox_type": "small",
+ "ready_seconds": 3,
+ "total_seconds": 83,
+ "billed_seconds": 41,
+ "dollars": 0.00041
+}
